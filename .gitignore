@@ -1,0 +1,9 @@
+.venv/
+.env
+smart_booking_agent/.env
+__pycache__/
+*.py[cod]
+*.db
+.pytest_cache/
+.adk/
+
